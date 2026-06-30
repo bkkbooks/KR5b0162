@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5b0162/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5b0162/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 羅天大醮午朝科
+  date: '2015-08-29 00:12:08.520611'
+  source:
+    repository: kanripo
+    path: KR5b0162
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0162_000-HFL.yaml, hash: 'sha256:f4d8151480cce98afd06bc092fc5d5e83bae1c1fa4753bcb4d23d5b70143043a'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0162_000-HFL.markers.yaml, hash: 'sha256:562a35c9ae0e86efb0b8fcf46dece374ffcde5341df7b5e9abf1b7da082d63c3'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0162_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 1709
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:bfa344bad1ec3268b7778a78176e2d78a7434be7cc4c48791425f4bb63d97bf2
